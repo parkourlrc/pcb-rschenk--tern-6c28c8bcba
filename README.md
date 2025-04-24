@@ -23,7 +23,11 @@ There are laser cutting files for a case in `case`. The switch plate is made fro
 
 ## Firmware
 
-This uses an identical matrix to the Hummingbird, so you can just lie to your firmware and tell it that it's a Hummingbird. As I mentioned, though, since I dropped the pinkies and use them as home-bottom, using the stock Hummingbird config will make your keymap look a bit strange. I've included a config for ZMK in `firmware/zmk` that tweaks the matrix mapping to allow your keymap to reflect the actual position of the keys.
+This uses an identical matrix to the Hummingbird, so you can just lie to your firmware and tell it that it's a Hummingbird. As I mentioned, though, since I dropped the pinkies and use them as home-bottom, using the stock Hummingbird config will make your keymap look a bit strange. 
+
+I've published a config as a ZMK module that tweaks the matrix mapping to allow your keymap to reflect the actual position of the keys, and provides this physical layout to ZMK Studio: [rschenk/zmk-keyboard-tern](https://github.com/rschenk/zmk-keyboard-tern).
+
+If you don't use modules, or prefer the old school way, then copy the contents of `firmware/zmk` into your zmk config.
 
 ## Build Guide
 
